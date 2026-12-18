@@ -44,3 +44,7 @@ Nenhuma peça tem bolso frontal visível. Não inferir fibra, gramatura, desempe
 ## Produção V4
 
 coleccion.webp e travertino.webp são cenas editoriais geradas com as três frentes verificadas como entradas diretas em cada geração. A primeira mostra todas as mangas, escala semelhante e etiqueta lateral da azul. A segunda mostra a preta por cima, com os demais emblemas ocultos pelas dobras. Etiquetas internas, pontos e textura sintética não servem para confirmar detalhes. A alternativa dobrada lado a lado foi rejeitada pela numeração inventada. Usar as frentes de fornecedor no zoom.
+
+## Prévia da galeria
+
+Sem zoom. Usar apenas a metade inferior das antigas vistas como simulação de costas identificada, com frentes das fotos do fornecedor. Confirmar costas antes da publicação. As cinco cenas estilo-*.webp são de campanha por IA, sem depoimentos. Referências diretas de pedido incluem as três peças, passeio e varanda usam a branca, café e casa usam a preta. Embalagem ilustrativa.

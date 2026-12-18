@@ -22,15 +22,10 @@
 #lp-master-wrapper .pc-note{font:13px/1.5 Arial,sans-serif;color:#57534d}
 #lp-master-wrapper .pc-caption{margin-top:18px}
 #lp-master-wrapper .pc-catalog{background:var(--paper)}
-#lp-master-wrapper .pc-photo{display:block;position:relative;border:none;padding:0;width:100%;background:#f6f6f6;overflow:hidden;cursor:zoom-in;aspect-ratio:4/5}
+#lp-master-wrapper .pc-photo{display:block;position:relative;border:none;padding:0;width:100%;background:#f6f6f6;overflow:hidden;aspect-ratio:4/5}
 #lp-master-wrapper .pc-photo img{height:100%;object-fit:contain}
 #lp-master-wrapper .pc-photo.pc-white img{transform:scale(1.39)}
-#lp-master-wrapper .pc-photo span{position:absolute;bottom:8px;right:8px;font:24px/36px Arial;width:36px;background:white;color:#111;border-radius:50%}
 #lp-master-wrapper .pc-catalog .pc-buy{margin-top:30px}
-#lp-master-wrapper dialog{width:min(96vw,860px);max-width:none;padding:0;border:none;background:#f6f6f6;color:#111}
-#lp-master-wrapper dialog::backdrop{background:#111b}
-#lp-master-wrapper dialog img{max-height:75svh;object-fit:contain}
-#lp-master-wrapper dialog button{background:black;color:white;border:0;font:15px Arial;min-height:44px;padding:10px 18px;cursor:pointer}
 #lp-master-wrapper .pc-life{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;gap:2vw;text-align:left}
 #lp-master-wrapper .pc-life img{aspect-ratio:4/5;object-fit:cover;object-position:top}
 #lp-master-wrapper .pc-faq{max-width:840px;margin:auto;text-align:left}
@@ -54,14 +49,24 @@
 #lp-master-wrapper .pc-end{grid-template-columns:1fr}
 #lp-master-wrapper .pc-bar{font-size:14px;gap:12px}
 }
-#lp-master-wrapper dialog .pc-pan{overflow:auto;max-height:72svh}
-#lp-master-wrapper dialog .pc-pan img{cursor:zoom-in}
-#lp-master-wrapper dialog .pc-pan.pc-large img{width:200%;max-width:none;max-height:none;cursor:zoom-out}
-#lp-master-wrapper dialog .pc-toggle{background:#f6f6f6;color:#111}
 @media(min-width:980px){
 #lp-master-wrapper h1 br{display:none}
 #lp-master-wrapper h1{font-size:min(5vw,68px)}
 #lp-master-wrapper .pc-hero .pc-offer{padding:22px 16px}
+}
+#lp-master-wrapper .pc-grid img{pointer-events:none;user-select:none}
+#lp-master-wrapper .pc-grid.pc-moving{scroll-snap-type:none;cursor:grabbing;user-select:none}
+#lp-master-wrapper .pc-pair{display:grid;grid-template-columns:1fr 1fr;gap:3px}
+#lp-master-wrapper .pc-back{position:relative;overflow:hidden;aspect-ratio:4/5;background:#e7ddd4}
+#lp-master-wrapper .pc-back img{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:auto;max-width:none;height:243%}
+#lp-master-wrapper .pc-scenes{grid-template-columns:repeat(5,1fr);margin-top:20px}
+#lp-master-wrapper .pc-scenes figcaption{font:normal 19px Georgia,serif}
+#lp-master-wrapper .pc-views{padding-inline:2%}
+#lp-master-wrapper .pc-views figure{min-width:0}
+#lp-master-wrapper .pc-views .pc-grid{margin-top:20px}
+@media(max-width:760px){
+#lp-master-wrapper .pc-grid{cursor:grab}
+#lp-master-wrapper .pc-views figure{flex-basis:94%}
 }
 </style>
 <div id="lp-master-wrapper" lang="es-CO">
@@ -86,12 +91,11 @@
 </section>
 <section class="pc-block pc-catalog">
 <p class="pc-label">Las tres incluidas</p><h2>El detalle de cada polo.</h2>
-<div class="pc-grid" role="region" tabindex="0" aria-label="Fotos del producto. Selecciona una para ampliarla.">
-<figure><button type="button" class="pc-photo pc-white" aria-label="Ampliar polo blanca"><img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/combo-polos-premium-colombia/main/images/blanco.webp" width="1000" height="856" alt="Vista frontal de la polo blanca" loading="lazy"><span aria-hidden="true">+</span></button><figcaption><h3>Blanca</h3>Franjas grises y negras en cuello y mangas.</figcaption></figure>
-<figure><button type="button" class="pc-photo " aria-label="Ampliar polo azul marino"><img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/combo-polos-premium-colombia/main/images/azul.webp" width="706" height="988" alt="Vista frontal de la polo azul marino" loading="lazy"><span aria-hidden="true">+</span></button><figcaption><h3>Azul marino</h3>Líneas azul claro junto a los botones.</figcaption></figure>
-<figure><button type="button" class="pc-photo " aria-label="Ampliar polo negra"><img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/combo-polos-premium-colombia/main/images/negro.webp" width="672" height="954" alt="Vista frontal de la polo negra" loading="lazy"><span aria-hidden="true">+</span></button><figcaption><h3>Negra</h3>Cuello negro y emblema en el pecho.</figcaption></figure>
+<div class="pc-grid" role="region" tabindex="0" aria-label="Fotos del producto. Desliza para ver los tres colores.">
+<figure><div class="pc-photo pc-white"><img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/combo-polos-premium-colombia/main/images/blanco.webp" width="1000" height="856" alt="Vista frontal de la polo blanca" loading="lazy"></div><figcaption><h3>Blanca</h3>Franjas grises y negras en cuello y mangas.</figcaption></figure>
+<figure><div class="pc-photo "><img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/combo-polos-premium-colombia/main/images/azul.webp" width="706" height="988" alt="Vista frontal de la polo azul marino" loading="lazy"></div><figcaption><h3>Azul marino</h3>Líneas azul claro junto a los botones.</figcaption></figure>
+<figure><div class="pc-photo "><img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/combo-polos-premium-colombia/main/images/negro.webp" width="672" height="954" alt="Vista frontal de la polo negra" loading="lazy"></div><figcaption><h3>Negra</h3>Cuello negro y emblema en el pecho.</figcaption></figure>
 </div>
-<dialog aria-label="Detalle de la polo"><form method="dialog"><button type="submit">Cerrar ×</button><button class="pc-toggle" type="button">Ampliar +</button></form><div class="pc-pan"></div></dialog>
 <a class="pc-buy es-popup-button-overwrite" role="button" tabindex="0">Pedir el combo · $249.000</a>
 </section>
 <section class="pc-block pc-life">
@@ -111,6 +115,24 @@
 <img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/combo-polos-premium-colombia/main/images/travertino.webp" width="1536" height="1024" alt="Las tres polos dobladas sobre piedra clara" loading="lazy">
 <div class="pc-offer"><p class="pc-label">Combo premium x3</p><h2>Blanca, azul marino<br> y negra.</h2><p class="pc-price">$249.000 <small>COP</small></p><p>El combo te sale a $83.000 por polo.</p><a class="pc-buy es-popup-button-overwrite" role="button" tabindex="0">Quiero mis 3 polos</a><p class="pc-note">Pagas al recibir tu pedido.</p></div>
 </section>
+<section class="pc-block pc-views">
+<p class="pc-label">Los tres colores</p><h2>De frente y de espalda.</h2>
+<p class="pc-note">Fotos frontales del producto. Las vistas de espalda son simulaciones con IA y pueden variar.</p>
+<div class="pc-grid" role="region" tabindex="0" aria-label="Frente y espalda de cada polo">
+<figure><div class="pc-pair"><div class="pc-photo pc-white"><img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/combo-polos-premium-colombia/main/images/blanco.webp" width="1000" height="856" alt="Vista frontal de la polo blanca" loading="lazy"></div><div class="pc-back"><img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/combo-polos-premium-colombia/main/images/vistas-blanco.webp" width="400" height="850" alt="Espalda simulada con IA, polo blanca" loading="lazy"></div></div><figcaption><h3>Blanca</h3>Frente · Espalda ilustrativa</figcaption></figure>
+<figure><div class="pc-pair"><div class="pc-photo "><img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/combo-polos-premium-colombia/main/images/azul.webp" width="706" height="988" alt="Vista frontal de la polo azul marino" loading="lazy"></div><div class="pc-back"><img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/combo-polos-premium-colombia/main/images/vistas-azul.webp" width="420" height="850" alt="Espalda simulada con IA, polo azul marino" loading="lazy"></div></div><figcaption><h3>Azul marino</h3>Frente · Espalda ilustrativa</figcaption></figure>
+<figure><div class="pc-pair"><div class="pc-photo "><img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/combo-polos-premium-colombia/main/images/negro.webp" width="672" height="954" alt="Vista frontal de la polo negra" loading="lazy"></div><div class="pc-back"><img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/combo-polos-premium-colombia/main/images/vistas-negro.webp" width="395" height="850" alt="Espalda simulada con IA, polo negra" loading="lazy"></div></div><figcaption><h3>Negra</h3>Frente · Espalda ilustrativa</figcaption></figure>
+</div></section>
+<section class="pc-block pc-catalog">
+<p class="pc-label">Inspiración Descontum</p><h2>Cinco momentos con el combo.</h2>
+<p class="pc-note">Escenas de campaña creadas con IA. No son testimonios de clientes.</p>
+<div class="pc-grid pc-scenes" role="region" tabindex="0" aria-label="Cinco escenas de campaña">
+<figure><img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/combo-polos-premium-colombia/main/images/estilo-pedido.webp" width="640" height="800" alt="Modelo con polo azul marino y las otras dos polos en una caja" loading="lazy"><figcaption>Al abrir el paquete</figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/combo-polos-premium-colombia/main/images/estilo-balcon.webp" width="640" height="800" alt="Polo blanca con jeans en un balcón" loading="lazy"><figcaption>Una mañana en el balcón</figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/combo-polos-premium-colombia/main/images/estilo-cafe.webp" width="640" height="800" alt="Modelo con polo negra en un café al aire libre" loading="lazy"><figcaption>Un café con amigos</figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/combo-polos-premium-colombia/main/images/estilo-paseo.webp" width="640" height="800" alt="Polo blanca y pantalón beige en una calle arbolada" loading="lazy"><figcaption>Un paseo por el barrio</figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/combo-polos-premium-colombia/main/images/estilo-casa.webp" width="640" height="800" alt="Modelo con gafas y polo negra en casa" loading="lazy"><figcaption>Listo para salir</figcaption></figure>
+</div></section>
 <div class="pc-bar" hidden><div>$249.000 COP<br><small>Combo x3</small></div><a class="pc-buy es-popup-button-overwrite" role="button" tabindex="0">Pedir ahora</a></div>
 </div>
 <script>
@@ -119,10 +141,9 @@
   const bar = root.querySelector('.pc-bar');
   const first = root.querySelector('.pc-hero .pc-buy');
   const last = root.querySelector('.pc-end .pc-buy');
-  const dialog = root.querySelector('dialog');
   function update(){
     bar.hidden = first.getBoundingClientRect().bottom > 0 ||
-      last.getBoundingClientRect().top < window.innerHeight || dialog.open;
+      last.getBoundingClientRect().top < window.innerHeight;
   }
   window.addEventListener('scroll', update, {passive:true});
   window.addEventListener('resize', update);
@@ -135,30 +156,20 @@
       }
     });
   });
-  const pan = dialog.querySelector('.pc-pan');
-  const toggle = dialog.querySelector('.pc-toggle');
-  function zoom(large){
-    pan.classList.toggle('pc-large', large);
-    toggle.textContent = large ? 'Reducir −' : 'Ampliar +';
-    pan.scrollLeft = (pan.scrollWidth - pan.clientWidth) / 2;
-    pan.scrollTop = 0;
-  }
-  function switchZoom(){ zoom(!pan.classList.contains('pc-large')); }
-  toggle.addEventListener('click', switchZoom);
-  pan.addEventListener('click', switchZoom);
-  root.querySelectorAll('.pc-photo').forEach(button => {
-    button.addEventListener('click', () => {
-      const photo = button.querySelector('img').cloneNode();
-      photo.loading = 'eager';
-      pan.append(photo);
-      dialog.showModal();
-      zoom(false);
-      update();
+  root.querySelectorAll('.pc-grid').forEach(row => {
+    let start, left;
+    row.addEventListener('pointerdown', e => {
+      if (e.pointerType !== 'mouse' || e.button !== 0 || row.scrollWidth <= row.clientWidth) return;
+      start = e.clientX;
+      left = row.scrollLeft;
+      row.setPointerCapture(e.pointerId);
+      row.classList.add('pc-moving');
     });
-  });
-  dialog.addEventListener('close', () => {
-    dialog.querySelector('img')?.remove();
-    update();
+    row.addEventListener('pointermove', e => {
+      if (row.hasPointerCapture(e.pointerId) && e.pointerType === 'mouse')
+        row.scrollLeft = left + start - e.clientX;
+    });
+    row.addEventListener('lostpointercapture', () => row.classList.remove('pc-moving'));
   });
 })();
 </script>
