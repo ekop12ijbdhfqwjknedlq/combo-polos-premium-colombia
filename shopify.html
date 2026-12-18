@@ -59,14 +59,31 @@
 #lp-master-wrapper .pc-pair{display:grid;grid-template-columns:1fr 1fr;gap:3px}
 #lp-master-wrapper .pc-back{position:relative;overflow:hidden;aspect-ratio:4/5;background:#e7ddd4}
 #lp-master-wrapper .pc-back img{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:auto;max-width:none;height:243%}
-#lp-master-wrapper .pc-scenes{grid-template-columns:repeat(5,1fr);margin-top:20px}
-#lp-master-wrapper .pc-scenes figcaption{font:normal 19px Georgia,serif}
+#lp-master-wrapper .pc-scenes{max-width:740px;margin:24px auto 0;text-align:left}
+#lp-master-wrapper .pc-scenes figure{display:grid;grid-template-columns:clamp(82px,23vw,124px) 1fr;align-items:center;gap:clamp(14px,3vw,28px);border-top:1px solid #d7d2c9;padding:18px 0}
+#lp-master-wrapper .pc-scenes figcaption{padding:0}
+#lp-master-wrapper .pc-scenes h3{font:normal clamp(21px,3vw,28px)/1.12 Georgia,serif;margin-bottom:7px}
+#lp-master-wrapper .pc-scenes p{font:15px/1.45 Arial,sans-serif;color:#46443f}
+#lp-master-wrapper .pc-scenes img{border-radius:4px;pointer-events:none}
 #lp-master-wrapper .pc-views{padding-inline:2%}
 #lp-master-wrapper .pc-views figure{min-width:0}
 #lp-master-wrapper .pc-views .pc-grid{margin-top:20px}
 @media(max-width:760px){
 #lp-master-wrapper .pc-grid{cursor:grab}
 #lp-master-wrapper .pc-views figure{flex-basis:94%}
+}
+#lp-master-wrapper .pc-illustration,#lp-master-wrapper .pc-credit{font:13px/1.45 Arial,sans-serif;color:#534e46}
+#lp-master-wrapper .pc-illustration{display:flex;align-items:center;flex-wrap:wrap;gap:2px 8px;margin-bottom:8px}
+#lp-master-wrapper .pc-illustration span{font-size:17px;letter-spacing:1px;color:#976311}
+#lp-master-wrapper .pc-credit{margin-top:10px}
+#lp-master-wrapper .pc-credit strong{color:#191917}
+@media(max-width:540px){
+#lp-master-wrapper .pc-scenes figure{align-items:start}
+#lp-master-wrapper .pc-scenes figcaption{display:contents}
+#lp-master-wrapper .pc-scenes img{grid-row:1/3}
+#lp-master-wrapper .pc-scenes figure{row-gap:8px}
+#lp-master-wrapper .pc-scenes :is(p,.pc-credit){grid-column:1/-1;margin:0}
+#lp-master-wrapper .pc-scenes h3{align-self:end;margin:0}
 }
 </style>
 <div id="lp-master-wrapper" lang="es-CO">
@@ -124,14 +141,39 @@
 <figure><div class="pc-pair"><div class="pc-photo "><img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/combo-polos-premium-colombia/main/images/negro.webp" width="672" height="954" alt="Vista frontal de la polo negra" loading="lazy"></div><div class="pc-back"><img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/combo-polos-premium-colombia/main/images/vistas-negro.webp" width="395" height="850" alt="Espalda simulada con IA, polo negra" loading="lazy"></div></div><figcaption><h3>Negra</h3>Frente · Espalda ilustrativa</figcaption></figure>
 </div></section>
 <section class="pc-block pc-catalog">
-<p class="pc-label">Inspiración Descontum</p><h2>Cinco momentos con el combo.</h2>
-<p class="pc-note">Escenas de campaña creadas con IA. No son testimonios de clientes.</p>
-<div class="pc-grid pc-scenes" role="region" tabindex="0" aria-label="Cinco escenas de campaña">
-<figure><img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/combo-polos-premium-colombia/main/images/estilo-pedido.webp" width="640" height="800" alt="Modelo con polo azul marino y las otras dos polos en una caja" loading="lazy"><figcaption>Al abrir el paquete</figcaption></figure>
-<figure><img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/combo-polos-premium-colombia/main/images/estilo-balcon.webp" width="640" height="800" alt="Polo blanca con jeans en un balcón" loading="lazy"><figcaption>Una mañana en el balcón</figcaption></figure>
-<figure><img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/combo-polos-premium-colombia/main/images/estilo-cafe.webp" width="640" height="800" alt="Modelo con polo negra en un café al aire libre" loading="lazy"><figcaption>Un café con amigos</figcaption></figure>
-<figure><img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/combo-polos-premium-colombia/main/images/estilo-paseo.webp" width="640" height="800" alt="Polo blanca y pantalón beige en una calle arbolada" loading="lazy"><figcaption>Un paseo por el barrio</figcaption></figure>
-<figure><img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/combo-polos-premium-colombia/main/images/estilo-casa.webp" width="640" height="800" alt="Modelo con gafas y polo negra en casa" loading="lazy"><figcaption>Listo para salir</figcaption></figure>
+<p class="pc-label">Campaña Descontum</p><h2>Tu combo, de cerca.</h2>
+<p class="pc-note">Dramatizaciones con personajes ficticios e imágenes de IA. No son reseñas de clientes.</p>
+<div class="pc-scenes">
+<figure><img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/combo-polos-premium-colombia/main/images/estilo-balcon.webp" width="640" height="800" alt="Polo blanca con jeans en un balcón" loading="lazy"><figcaption>
+<h3>01 — Calidad y detalles</h3>
+<div class="pc-illustration"><span aria-hidden="true">★★★★★</span> Calificación ilustrativa</div>
+<p>Parce, miren los detalles de estas polos. El cuello, los botones, los acabados… Y los tres colores combinan prácticamente con todo.</p>
+<div class="pc-credit"><strong>Andrés Felipe Restrepo</strong> · Personaje ficticio</div>
+</figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/combo-polos-premium-colombia/main/images/estilo-pedido.webp" width="640" height="800" alt="Modelo con polo azul marino y las otras dos polos en una caja" loading="lazy"><figcaption>
+<h3>02 — Pago contra entrega</h3>
+<div class="pc-illustration"><span aria-hidden="true">★★★★★</span> Calificación ilustrativa</div>
+<p>¿Lo mejor? Que podés hacer tu pedido y pagar cuando llegue a tu casa. Así de fácil, sin tener que adelantar el dinero.</p>
+<div class="pc-credit"><strong>Sebastián Ramírez</strong> · Personaje ficticio</div>
+</figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/combo-polos-premium-colombia/main/images/estilo-cafe.webp" width="640" height="800" alt="Modelo con polo negra en un café al aire libre" loading="lazy"><figcaption>
+<h3>03 — Precio y oportunidad</h3>
+<div class="pc-illustration"><span aria-hidden="true">★★★★★</span> Calificación ilustrativa</div>
+<p>¿Tres polos por $249.000? Hagan las cuentas, son apenas $83.000 por cada una. Una excelente opción para renovar el armario.</p>
+<div class="pc-credit"><strong>Carlos Eduardo Martínez</strong> · Personaje ficticio</div>
+</figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/combo-polos-premium-colombia/main/images/estilo-paseo.webp" width="640" height="800" alt="Polo blanca y pantalón beige en una calle arbolada" loading="lazy"><figcaption>
+<h3>04 — Elegancia y estilo</h3>
+<div class="pc-illustration"><span aria-hidden="true">★★★★★</span> Calificación ilustrativa</div>
+<p>Con un buen pantalón, unos zapatos y cualquiera de estas polos ya tenés una pinta elegante sin complicarte demasiado.</p>
+<div class="pc-credit"><strong>Juan Pablo Gómez</strong> · Personaje ficticio</div>
+</figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/combo-polos-premium-colombia/main/images/estilo-casa.webp" width="640" height="800" alt="Modelo con gafas y polo negra en casa" loading="lazy"><figcaption>
+<h3>05 — Versatilidad del combo</h3>
+<div class="pc-illustration"><span aria-hidden="true">★★★★★</span> Calificación ilustrativa</div>
+<p>La blanca para salir, la azul para una reunión y la negra para una cena. Tres colores que siempre vale la pena tener en el armario.</p>
+<div class="pc-credit"><strong>Santiago Herrera</strong> · Personaje ficticio</div>
+</figcaption></figure>
 </div></section>
 <div class="pc-bar" hidden><div>$249.000 COP<br><small>Combo x3</small></div><a class="pc-buy es-popup-button-overwrite" role="button" tabindex="0">Pedir ahora</a></div>
 </div>
